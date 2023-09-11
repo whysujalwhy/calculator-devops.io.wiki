@@ -12,7 +12,6 @@ This documentation provides an overview of the implementation and usage of a bas
 
 2. User Interface
   - Display
-  - Buttons
 
 3. Functionality
   - Arithmetic Operations
