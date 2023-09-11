@@ -16,6 +16,7 @@ This documentation provides an overview of the implementation and usage of a bas
 3. Functionality
   - Arithmetic Operations
   - Trigonometric Functions
+  - And others.
 
 4. Customization
   - Styling
@@ -27,7 +28,6 @@ This documentation provides an overview of the implementation and usage of a bas
 
 6. Contributing
   - Code of Conduct
-
 
 **Getting Started**
 
