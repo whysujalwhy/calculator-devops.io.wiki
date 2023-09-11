@@ -63,3 +63,52 @@ The calculator includes a set of buttons for various functions, including:
 - Clear (C)
 - Equals (=)
 
+**Functionality**
+
+**Arithmetic Operations**
+The calculator supports the following arithmetic operations:
+- Addition (+)
+- Subtraction (-)
+- Multiplication (*)
+- Division (/)
+
+Users can perform these operations by entering numbers and using the respective operator buttons.
+
+**Trigonometric Functions**
+
+The calculator provides basic trigonometric functions:
+
+- Sine (sin)
+- Cosine (cos)
+- Tangent (tan)
+
+Users can enter an angle in degrees and calculate the corresponding trigonometric value by pressing the respective function button.
+
+**Customization**
+
+**Styling**
+
+You can customize the calculator's appearance by modifying the CSS file (styles.css). Adjust fonts, colors, button sizes, and other styles to match your preferences.
+
+**Extending Functionality**
+
+To add more features or functions to the calculator, you can extend the JavaScript file (script.js). Consider incorporating advanced math functions or additional operations as needed.
+
+**Troubleshooting**
+
+**Common Issues**
+
+If you encounter any issues while using the calculator, here are some common troubleshooting tips:
+   -Ensure that you are using a modern web browser.
+   -Check for syntax errors or typos in the HTML, CSS, or JavaScript files.
+   -Make sure you have an internet connection if the calculator accesses online resources (if applicable).
+
+**Error Handling**
+
+The calculator includes basic error handling to display "Error" in the event of calculation errors, such as division by zero or invalid input. You can further enhance error handling based on your requirements.
+
+**Contributing**
+If you would like to contribute to the calculator project, please follow the guidelines in the project's README file. We welcome contributions and suggestions from the community.
+
+For information on our code of conduct and how to contribute, please refer to the project's repository.
+
