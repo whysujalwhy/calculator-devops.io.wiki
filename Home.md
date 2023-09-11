@@ -6,22 +6,28 @@ This documentation provides an overview of the implementation and usage of a bas
 
 **Table of Contents**
 1. Getting Started
-   -Requirements
-   -Installation
-   -Usage
+   - Requirements
+   - Installation
+   - Usage
 
 2. User Interface
-  -Display
-  -Buttons
+  - Display
+  - Buttons
 
 3. Functionality
-  -Arithmetic Operations
-  -Trigonometric Functions
+  - Arithmetic Operations
+  - Trigonometric Functions
 
 4. Customization
-  -Styling
-  -Extending Functionality
+  - Styling
+  - Extending Functionality
 
 5. Troubleshooting
-  -Common Issues
-  -Error Handling
+  - Common Issues
+  - Error Handling
+
+6. Contributing
+  - Code of Conduct
+
+
+**Getting Started**
