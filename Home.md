@@ -6,9 +6,9 @@ This documentation provides an overview of the implementation and usage of a bas
 
 **Table of Contents**
 1. Getting Started
-   - Requirements
-   - Installation
-   - Usage
+  - Requirements
+  - Installation
+  - Usage
 
 2. User Interface
   - Display
