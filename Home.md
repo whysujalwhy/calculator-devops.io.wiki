@@ -31,6 +31,7 @@ This documentation provides an overview of the implementation and usage of a bas
 
 
 **Getting Started**
+
 **Requirements**
 
 To use the scientific calculator, you need:
